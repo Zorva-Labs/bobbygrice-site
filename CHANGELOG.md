@@ -2,6 +2,14 @@
 
 Newest first. One entry per session that changed this repo: what changed, why, what the client asked for, what is still owed. Infrastructure changes also go in `site.json` and `CLAUDE.md`. Entries dated before 2026-09-17 are reconstructed from git history; the reasoning behind them is in `CLAUDE.md` and in `~/fleet/docs/archive`.
 
+## 2026-11-25 — New single on the home page: "From The Lost Road (To The Crossroad)"
+
+- **Asked:** Bobby, 2026-11-25 (to Michael's iCloud, forwarded): "would you add my new release picture on my website home page? attached is the release picture and along with text info!" His line: the new release "From The Lost Road To The Crossroad" is "now available on all platforms."
+- **What:** a New Single section right under the hero (`#new-single`, before the Legacy Edition section). It reuses the album section's frame (`.album.release`, `.album-art.single`): his 3000×3000 release picture, click-to-expand, with the title as the stores print it, the November 20, 2026 release date, and his co-writers Mike Richards and Gary Boevers. There are Spotify, Apple Music and YouTube buttons. The original is `images/single-lost-road.jpg` (from his PNG); `scripts/images.py` writes the 400/800/1200 WebP copies. The schema's `album` list gained the single (`SingleRelease`, `datePublished` 2026-11-20, Apple URL). `llms.txt` names it and its links.
+- **Sources:** the date, writers and CD Baby distribution come from the stores: Apple Music/iTunes lookup id 6838481274; Spotify album 4aSymNCdHeJwwuJ2WqbweN, linked from his artist page 3TQ2y7VCerGJWugyiDvtlH; YouTube "Bobby G. Rice - Topic" (Provided to YouTube by CDBaby, ℗ 2026 Bobby G. Rice). Checked 2026-11-25.
+- **Checked:** `site-kit check` has no failures. At 375px nothing is wider than the viewport and the buttons are 65px tall; at 1280px the cover sits beside the text. Deployed with `fleet deploy` and submitted (IndexNow 200, Search Console, Bing).
+- **Still owed:** an Amazon Music link. No Amazon listing for the single could be found yet; add a fourth button when it shows. The hero, its share card and the FAQ answer ("His newest album, Legacy Edition") are unchanged, and that answer is still true.
+
 ## 2026-11-18 — Breadcrumbs rooted at "Country Singer Bobby G. Rice"
 
 - **Asked:** Michael, 2026-11-18: "all sites present and future should use bread crumbs and never use Home for the homepage it should be a keyword that makes sense."

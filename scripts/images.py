@@ -18,6 +18,7 @@ GALLERY = [f'nashvilleweddingcollection-{n}.jpg' for n in (1, 2, 3, 4, 6, 7, 8, 
 SPEC = {
     'hero-bobby.png': ([300, 450, 600, 900], True),
     'bio-bobby.png': ([240, 320, 400, 500], True),
+    'single-lost-road.jpg': ([400, 800, 1200], False),
     'album-legacy-front.jpg': ([400, 800, 1200], False),
     'album-legacy-back.jpg': ([400, 800, 1200], False),
     'album-then-and-now.jpg': ([300, 600], False),

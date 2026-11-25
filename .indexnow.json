@@ -2,13 +2,13 @@
   "host": "www.bobbygrice.com",
   "endpoint": "https://www.bing.com/indexnow",
   "version": 2,
-  "submitted": "2026-11-18T12:04:43.453Z",
+  "submitted": "2026-11-25T15:14:14.715Z",
   "google": {
     "property": "sc-domain:bobbygrice.com",
     "sitemaps": [
       "https://www.bobbygrice.com/sitemap.xml"
     ],
-    "submitted": "2026-11-18T12:04:44.185Z"
+    "submitted": "2026-11-25T15:14:15.769Z"
   },
   "bing": {
     "site": "https://bobbygrice.com/",
@@ -19,8 +19,8 @@
   },
   "urls": {
     "https://www.bobbygrice.com/": {
-      "hash": "133d22763ea5d0bb",
-      "changed": "2026-10-09"
+      "hash": "6a53db1b24ea5dcd",
+      "changed": "2026-11-25"
     },
     "https://www.bobbygrice.com/bio": {
       "hash": "4189982dc32ab63a",

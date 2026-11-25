@@ -136,6 +136,17 @@
       "album": [
         {
           "@type": "MusicAlbum",
+          "name": "From The Lost Road (To The Crossroad)",
+          "albumReleaseType": "https://schema.org/SingleRelease",
+          "datePublished": "2026-11-20",
+          "image": "https://www.bobbygrice.com/images/single-lost-road-1200.webp",
+          "url": "https://music.apple.com/us/album/from-the-lost-road-to-the-crossroad-single/6838481274",
+          "byArtist": {
+            "@id": "https://www.bobbygrice.com/#musicgroup"
+          }
+        },
+        {
+          "@type": "MusicAlbum",
           "name": "Legacy Edition",
           "byArtist": {
             "@id": "https://www.bobbygrice.com/#musicgroup"
@@ -749,6 +760,9 @@
       color: #c9a84c;
     }
     .album-cover { cursor: zoom-in; }
+    /* New single (2026-11-25): one cover, same frame as the album */
+    .release { border-bottom: 0; }
+    .album-art.single { grid-template-columns: 1fr; max-width: 440px; width: 100%; justify-self: center; }
     .album-announcement {
       max-width: 880px;
       margin: 64px auto 0;
@@ -1623,6 +1637,39 @@
             <div class="hero-stat-number">#1</div>
             <div class="hero-stat-label">Hit Single</div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Single Section -->
+  <section class="album release" id="new-single">
+    <div class="album-inner">
+      <div class="album-art single reveal">
+        <button type="button" class="album-cover" onclick="openAlbumLightbox('images/single-lost-road-1200.webp', 'Bobby G. Rice — From The Lost Road (To The Crossroad) single cover')" aria-label="Expand the From The Lost Road (To The Crossroad) cover">
+          <img loading="lazy" decoding="async" src="images/single-lost-road-800.webp" srcset="images/single-lost-road-400.webp 400w, images/single-lost-road-800.webp 800w, images/single-lost-road-1200.webp 1200w" sizes="(max-width: 480px) calc(100vw - 40px), 440px" width="1200" height="1200" alt="Bobby G. Rice — From The Lost Road (To The Crossroad) single cover: Bobby leaning on a brick wall beside a signpost where a dirt road forks at sunset">
+        </button>
+      </div>
+      <div class="album-info reveal reveal-delay-1">
+        <p class="album-eyebrow">New Single Out Now</p>
+        <h2 class="album-title">From The Lost Road (To The Crossroad)</h2>
+        <p class="album-desc">Bobby&rsquo;s new release came out November 20, 2026, and it&rsquo;s available now on all platforms. He wrote it with Mike Richards and Gary Boevers.</p>
+        <div class="album-links">
+          <a class="album-link" href="https://open.spotify.com/album/4aSymNCdHeJwwuJ2WqbweN" target="_blank" rel="noopener" aria-label="Listen to From The Lost Road (To The Crossroad) on Spotify">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.5 17.32a.75.75 0 0 1-1.03.25c-2.82-1.72-6.37-2.11-10.56-1.16a.75.75 0 1 1-.33-1.46c4.58-1.04 8.5-.59 11.67 1.34.35.22.46.69.25 1.03zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.23-1.98-8.15-2.56-11.97-1.4a.94.94 0 1 1-.54-1.8c4.37-1.32 9.79-.68 13.5 1.6.44.27.58.85.3 1.29zm.13-3.4C15.27 8.4 8.83 8.18 5.1 9.31a1.12 1.12 0 1 1-.65-2.15c4.28-1.3 11.39-1.05 15.88 1.61a1.12 1.12 0 1 1-1.15 1.92z"/></svg>
+            <span>Spotify</span>
+            <span class="album-link-arrow">&rarr;</span>
+          </a>
+          <a class="album-link" href="https://music.apple.com/us/album/from-the-lost-road-to-the-crossroad-single/6838481274" target="_blank" rel="noopener" aria-label="Listen to From The Lost Road (To The Crossroad) on Apple Music">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.99 6.12c0-.5-.05-1-.16-1.49a5.05 5.05 0 0 0-.47-1.32 4.6 4.6 0 0 0-2-2A5.05 5.05 0 0 0 20.04.84c-.5-.1-1-.15-1.5-.16-.13 0-.26 0-.39-.01H5.85c-.13 0-.26 0-.39.01-.5.01-1 .06-1.49.16-.46.1-.9.25-1.32.47a4.6 4.6 0 0 0-2 2A5.05 5.05 0 0 0 .17 4.63c-.1.5-.15 1-.16 1.49v11.76c.01.5.06 1 .16 1.49.1.46.25.9.47 1.32a4.6 4.6 0 0 0 2 2c.42.22.86.37 1.32.47.5.1 1 .15 1.49.16h12.69c.5-.01 1-.06 1.5-.16.46-.1.9-.25 1.31-.47a4.6 4.6 0 0 0 2-2c.22-.42.37-.86.47-1.32.11-.49.16-.99.16-1.49V6.12zm-6.13 3.4v6.46c0 .42-.04.83-.27 1.2-.23.37-.55.6-.96.72-.24.07-.49.1-.74.12-.94.06-1.76-.6-1.9-1.5a1.7 1.7 0 0 1 1.27-1.9c.26-.06.53-.08.79-.13.27-.05.42-.2.45-.47.01-.06.01-.12.01-.18V8.2c0-.07-.01-.13-.02-.2-.03-.2-.16-.32-.36-.31-.12 0-.24.03-.36.05l-3.8.77-.85.18c-.3.07-.43.22-.45.53v6.3c0 .42-.04.83-.27 1.2-.23.37-.56.6-.97.72-.24.07-.49.1-.74.12-.94.05-1.76-.6-1.9-1.5a1.7 1.7 0 0 1 1.28-1.9c.26-.06.52-.08.78-.13.28-.05.43-.2.45-.48V6.95c0-.36.16-.58.5-.66.32-.07.65-.13.97-.2l4.66-.94.84-.17c.43-.08.8.18.85.62.01.07.01.14.01.21v3.71z"/></svg>
+            <span>Apple Music</span>
+            <span class="album-link-arrow">&rarr;</span>
+          </a>
+          <a class="album-link" href="https://www.youtube.com/playlist?list=OLAK5uy_me4gaiF8EyqdLDTi-SvM48GAIwetJrm8Q" target="_blank" rel="noopener" aria-label="Listen to From The Lost Road (To The Crossroad) on YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2C0 8.07 0 12 0 12s0 3.93.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+            <span>YouTube</span>
+            <span class="album-link-arrow">&rarr;</span>
+          </a>
         </div>
       </div>
     </div>
