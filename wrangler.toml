@@ -5,7 +5,7 @@ pages_build_output_dir = "dist"
 [vars]
 STAFF_EMAIL = "bobbynalice@yahoo.com"
 MAIL_DEFAULT_REPLY = "bobbynalice@yahoo.com"
-MAIL_FROM = "Bobby G. Rice website <website@leads.nashvilleswebdesign.com>"
+MAIL_FROM = "Bobby G. Rice website <website@leads.bobbygrice.com>"
 SITE_DOMAIN = "bobbygrice.com"
 SITE_NAME = "Bobby G. Rice"
 GEO_ALLOW = "US,CA,GB"

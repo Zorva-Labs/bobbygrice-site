@@ -2,6 +2,16 @@
 
 Newest first. One entry per session that changed this repo: what changed, why, what the client asked for, what is still owed. Infrastructure changes also go in `site.json` and `CLAUDE.md`. Entries dated before 2026-09-17 are reconstructed from git history; the reasoning behind them is in `CLAUDE.md` and in `~/fleet/docs/archive`.
 
+## 2026-12-17 — the lead mail sends from bobbygrice.com's own domain
+- **Asked (Michael):** "send it from its own domain so it doesnt go to spam", then "always do this when possible", and for the live sites, "all sites going forward". The estate rule is `~/fleet/docs/reference/email.md` → The client's own sender.
+- **What:**
+  - `leads.bobbygrice.com` was onboarded for Cloudflare Email Sending in this zone on nwd (subdomain `42685b8ff420464f883ea6d50b993e4d`). Cloudflare wrote only `cf-bounce.leads.` MX ×3 + SPF, DKIM `cf-bounce._domainkey.leads.` and `_dmarc.leads` at `p=reject`. Every record outside `leads.` (the root's MX, SPF and TXT included) is unchanged, compared through the API before and after.
+  - `MAIL_FROM` is now `Bobby G. Rice website <website@leads.bobbygrice.com>` (wrangler.toml, site.json, the manual). Before, it was the shared `website@leads.nashvilleswebdesign.com`. The mail Worker is unchanged.
+- **Proved:**
+  - A REST test from `website@leads.bobbygrice.com` to michael@ arrived in the Gmail inbox (Gmail `1a2864cfa8561f71`), with DKIM passing for `leads.bobbygrice.com` (selector `cf-bounce`) and SPF for `cf-bounce.leads.bobbygrice.com` (DMARC is re-checked once Gmail's cached miss on the new `_dmarc.leads` expires; the record is published, `v=DMARC1; p=reject;`).
+  - Production was deployed, and the Pages API shows the new `MAIL_FROM`. `site-kit lead-test` saved the row, removed it and handed the mail to Cloudflare for bobbynalice@yahoo.com.
+- **Owed:** nothing. If a lead lands in junk, the answer is "Not spam" plus `leads.bobbygrice.com` as a safe sender.
+
 ## 2026-11-25 — New single on the home page: "From The Lost Road (To The Crossroad)"
 
 - **Asked:** Bobby, 2026-11-25 (to Michael's iCloud, forwarded): "would you add my new release picture on my website home page? attached is the release picture and along with text info!" His line: the new release "From The Lost Road To The Crossroad" is "now available on all platforms."
