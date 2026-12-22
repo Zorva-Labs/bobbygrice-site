@@ -1,5 +1,8 @@
 # Changelog — Bobby G. Rice
 
+## 2026-12-22 — Artist bio answer sections
+- Marked the existing career summary as the short answer and organized unchanged biography paragraphs into clear headings for the signature hit, early career, stages and current work. No biography or career claims rewritten.
+
 ## 2026-12-22 — Homepage booking shortcut
 - Added a visible Book Bobby button in the homepage hero using the existing gold contact-button design and navigation to the existing booking section. Existing booking form, contact details and routing unchanged.
 
