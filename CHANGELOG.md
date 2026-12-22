@@ -1,5 +1,8 @@
 # Changelog — Bobby G. Rice
 
+## 2026-12-22 — Homepage booking shortcut
+- Added a visible Book Bobby button in the homepage hero using the existing gold contact-button design and navigation to the existing booking section. Existing booking form, contact details and routing unchanged.
+
 Newest first. One entry per session that changed this repo: what changed, why, what the client asked for, what is still owed. Infrastructure changes also go in `site.json` and `CLAUDE.md`. Entries dated before 2026-09-17 are reconstructed from git history; the reasoning behind them is in `CLAUDE.md` and in `~/fleet/docs/archive`.
 
 ## 2026-12-17 — the lead mail sends from bobbygrice.com's own domain
