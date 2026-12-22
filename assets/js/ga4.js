@@ -30,4 +30,14 @@
   function later() { setTimeout(load, GA4_WAIT); }
   if (document.readyState === 'complete') later();
   else window.addEventListener('load', later);
+
+  /* tel: taps are queued even before gtag.js arrives; the stub holds them. */
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('tel:') === 0) {
+      window.gtag('event', 'click_to_call', { link_url: href });
+    }
+  }, true);
 })();
