@@ -1,5 +1,10 @@
 # Changelog — Bobby G. Rice
 
+## 2026-12-22 — Booking CTA, trust, schema and conversion tracking
+- No public phone number is on file (`site.json` phone is empty; Bobby has not published one), so the header, hero and a sticky mobile bar carry a Book Bobby button to the existing form instead of a `tel:` link. The form stays at three fields. Trust lines beside it use only facts already on the page: 30 Billboard charted singles, the 1973 CMA nominations, Grand Ole Opry appearances, and availability for concerts, festivals and private events.
+- JSON-LD gained the Spotify artist URL already recorded in this changelog (`sameAs`), a booking `contactPoint` that points at the form, `makesOffer` for live performances, and US nationality from the published birthplace. Telephone, street address, geo, hours, priceRange and AggregateRating were left off because they are not published. Titles and descriptions were sharpened for click-through.
+- Form submit now reports `form_submit` (the beacon had been looking for `[data-form]`, which the booking form lacked) and GA4 `generate_lead` on a saved lead. `tel:` clicks still report to `/traffic` and now also fire a GA4 `click_to_call` event if a number is published later. Turnstile is still off: no site key is on file, and the account widget quota was already full.
+
 ## 2026-12-22 — Align AI-readable artist facts
 - Aligned the llms.txt career length and CMA wording with the existing visible biography and awards list; removed a song not named on the public pages. Homepage description no longer asserts a conflicting nomination count. No new career claims.
 

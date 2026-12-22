@@ -10,8 +10,8 @@
   <meta name="format-detection" content="telephone=no">
 
   <!-- Primary SEO -->
-  <title>Bobby Rice (Bobby G. Rice) Biography | Country Music Legend</title>
-  <meta name="description" content="The story of Bobby G. Rice, known as Bobby Rice: from his family&#39;s radio show in Wisconsin to 30 Billboard chart hits, CMA nominations and the Grand Ole Opry.">
+  <title>Bobby Rice Biography | #1 Hit, CMA Nods &amp; the Opry</title>
+  <meta name="description" content="Bobby Rice biography: Wisconsin radio roots, 30 Billboard hits, 1973 CMA nominations, Grand Ole Opry, and the #1 song You Lay So Easy On My Mind.">
   <meta name="keywords" content="Bobby G Rice biography, Bobby G. Rice bio, country music history, You Lay So Easy On My Mind, CMA 1973, Grand Ole Opry, Boscobel Wisconsin, country music legend">
   <meta name="author" content="Bobby G. Rice">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -21,8 +21,8 @@
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://www.bobbygrice.com/bio">
-  <meta property="og:title" content="Bobby Rice (Bobby G. Rice) Biography | Country Music Legend">
-  <meta property="og:description" content="Legendary country music singer-songwriter with 30 Billboard charted singles, CMA nominations, and over four decades of entertaining.">
+  <meta property="og:title" content="Bobby Rice Biography | #1 Hit, CMA Nods &amp; the Opry">
+  <meta property="og:description" content="Bobby Rice biography: Wisconsin radio roots, 30 Billboard hits, 1973 CMA nominations, Grand Ole Opry, and the #1 song You Lay So Easy On My Mind.">
   <meta property="og:image" content="https://www.bobbygrice.com/images/share-about-bobby.jpg">
   <meta property="og:image:secure_url" content="https://www.bobbygrice.com/images/share-about-bobby.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -37,8 +37,8 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://www.bobbygrice.com/bio">
-  <meta name="twitter:title" content="Bobby Rice (Bobby G. Rice) Biography | Country Music Legend">
-  <meta name="twitter:description" content="30 Billboard Charted Singles. CMA Nominated. Over four decades of legendary country music.">
+  <meta name="twitter:title" content="Bobby Rice Biography | #1 Hit, CMA Nods &amp; the Opry">
+  <meta name="twitter:description" content="Bobby Rice biography: Wisconsin radio roots, 30 Billboard hits, 1973 CMA nominations, Grand Ole Opry, and the #1 song You Lay So Easy On My Mind.">
   <meta name="twitter:image" content="https://www.bobbygrice.com/images/share-about-bobby.jpg">
   <meta name="twitter:image:alt" content="Bobby G. Rice, arms folded, in an embroidered white western shirt">
 
@@ -62,8 +62,8 @@
       "@type": "AboutPage",
       "@id": "https://www.bobbygrice.com/bio#webpage",
       "url": "https://www.bobbygrice.com/bio",
-      "name": "Bobby Rice (Bobby G. Rice) Biography | Country Music Legend",
-      "description": "The story of Bobby G. Rice, known as Bobby Rice: from his family's radio show in Wisconsin to 30 Billboard chart hits, CMA nominations and the Grand Ole Opry.",
+      "name": "Bobby Rice Biography | #1 Hit, CMA Nods & the Opry",
+      "description": "Bobby Rice biography: Wisconsin radio roots, 30 Billboard hits, 1973 CMA nominations, Grand Ole Opry, and the #1 song You Lay So Easy On My Mind.",
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://www.bobbygrice.com/#website",
@@ -86,7 +86,7 @@
         "height": 800
       },
       "inLanguage": "en-US",
-      "dateModified": "2026-10-09"
+      "dateModified": "2026-12-22"
     },
     {
       "@type": "Person",
@@ -104,6 +104,13 @@
         "@type": "Place",
         "name": "Boscobel, Wisconsin, USA"
       },
+      "nationality": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "sameAs": [
+        "https://open.spotify.com/artist/3TQ2y7VCerGJWugyiDvtlH"
+      ],
       "knowsAbout": [
         "Country Music",
         "Songwriting",
@@ -204,6 +211,15 @@
     .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
     .hamburger.active span:nth-child(2) { opacity: 0; }
     .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+    .nav-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 44px; padding: 8px 18px; border: 1px solid #c9a84c;
+      color: #c9a84c; text-decoration: none; font-family: 'Bebas Neue', sans-serif;
+      font-size: 1rem; letter-spacing: 3px; text-transform: uppercase; white-space: nowrap;
+      transition: background 0.3s, color 0.3s;
+    }
+    .nav-cta:hover { background: #c9a84c; color: #0a0a0a; }
+    .mobile-book { display: none; }
 
     /* ===== HERO BANNER ===== */
     .bio-hero {
@@ -625,6 +641,18 @@
       .nav-links.open { display: flex; }
       .nav-links a { font-size: 1.5rem; }
       .hamburger { display: flex; }
+      .nav-cta { display: none; }
+      .mobile-book {
+        display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 999;
+        padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+        background: rgba(10,10,10,0.96); border-top: 1px solid rgba(201,168,76,0.4);
+      }
+      .mobile-book a {
+        width: 100%; text-align: center; padding: 14px 20px;
+        background: #c9a84c; color: #0a0a0a; text-decoration: none;
+        font-family: 'Bebas Neue', sans-serif; letter-spacing: 4px; text-transform: uppercase;
+      }
+      body { padding-bottom: 76px; }
       .bio-hero { padding: 90px 0 30px; }
       .bio-hero-content { padding: 25px 20px 30px; gap: 20px; }
       .bio-hero-image img { width: 240px; }
@@ -683,6 +711,7 @@
       <li><a href="/#videos" onclick="closeMenu()">Videos</a></li>
       <li><a href="/#contact" onclick="closeMenu()">Contact</a></li>
     </ul>
+    <a href="/#contact" class="nav-cta">Book Bobby</a>
     <div class="hamburger" id="hamburger" onclick="toggleMenu()">
       <span></span><span></span><span></span>
     </div>
@@ -914,6 +943,10 @@
       <a href="/privacy">Privacy</a>
     </div>
   </footer>
+
+  <div class="mobile-book">
+    <a href="/#contact">Book Bobby</a>
+  </div>
 
   <script>
     // Particles
