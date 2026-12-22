@@ -134,6 +134,15 @@
     .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
     .hamburger.active span:nth-child(2) { opacity: 0; }
     .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+    .nav-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 44px; padding: 8px 18px; border: 1px solid #c9a84c;
+      color: #c9a84c; text-decoration: none; font-family: 'Bebas Neue', sans-serif;
+      font-size: 1rem; letter-spacing: 3px; text-transform: uppercase; white-space: nowrap;
+      transition: background 0.3s, color 0.3s;
+    }
+    .nav-cta:hover { background: #c9a84c; color: #0a0a0a; }
+    .mobile-book { display: none; }
 
     /* ===== HERO BANNER ===== */
     .bio-hero {
@@ -485,6 +494,18 @@
       .nav-links.open { display: flex; }
       .nav-links a { font-size: 1.5rem; }
       .hamburger { display: flex; }
+      .nav-cta { display: none; }
+      .mobile-book {
+        display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 999;
+        padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+        background: rgba(10,10,10,0.96); border-top: 1px solid rgba(201,168,76,0.4);
+      }
+      .mobile-book a {
+        width: 100%; text-align: center; padding: 14px 20px;
+        background: #c9a84c; color: #0a0a0a; text-decoration: none;
+        font-family: 'Bebas Neue', sans-serif; letter-spacing: 4px; text-transform: uppercase;
+      }
+      body { padding-bottom: 76px; }
       .bio-hero { padding: 90px 0 30px; }
       .bio-hero-content { padding: 25px 20px 30px; gap: 20px; }
       .bio-hero-image img { width: 240px; }
@@ -607,6 +628,7 @@
       <li><a href="/#videos" onclick="closeMenu()">Videos</a></li>
       <li><a href="/#contact" onclick="closeMenu()">Contact</a></li>
     </ul>
+    <a href="/#contact" class="nav-cta">Book Bobby</a>
     <div class="hamburger" id="hamburger" onclick="toggleMenu()">
       <span></span><span></span><span></span>
     </div>
@@ -645,14 +667,14 @@
     <p>The site sets one cookie of its own, <code>ts_src</code>, when a visit begins. It remembers where the visit came from (the referring site or ad, the first page, your kind of device and the time), holds no identifier, and is gone when you close your browser. Google Analytics sets <code>_ga</code> and <code>_ga_FM5M8NEW51</code>, and YouTube&rsquo;s player sets its own.</p>
 
     <h2>Google Analytics</h2>
-    <p>We use Google Analytics as a second count of visits. Google&rsquo;s script loads at your first tap, key press or scroll, or a few seconds after the page has finished loading, and then sends Google the pages you view and how you arrived, under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s privacy policy</a>. <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google&rsquo;s opt-out add-on</a>, or blocking cookies for this site, turns it off.</p>
+    <p>We use Google Analytics as a second count of visits. Google&rsquo;s script loads at your first tap, key press or scroll, or a few seconds after the page has finished loading, and then sends Google the pages you view, how you arrived, and when a booking form is sent, under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s privacy policy</a>. <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google&rsquo;s opt-out add-on</a>, or blocking cookies for this site, turns it off.</p>
 
     <h2>Other services</h2>
     <p>Cloudflare hosts the site and sees your IP address when it sends you a page, like any host. The typefaces come from Google Fonts, so Google sees your IP address when your browser loads them.</p>
 
     <h2>Questions</h2>
     <p>Write to Bobby through <a href="/#contact">the contact form on the home page</a> with any question about your information, or to have a message you sent deleted.</p>
-    <p>Last updated November 7, 2026.</p>
+    <p>Last updated December 22, 2026.</p>
   </section>
 
   <footer class="footer">
@@ -671,6 +693,10 @@
       <a href="/privacy">Privacy</a>
     </div>
   </footer>
+
+  <div class="mobile-book">
+    <a href="/#contact">Book Bobby</a>
+  </div>
 
   <script>
     // Particles

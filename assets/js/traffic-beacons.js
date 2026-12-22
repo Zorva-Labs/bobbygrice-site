@@ -120,7 +120,7 @@
   /* Submitted, which is not the same as delivered — the matching
      form_complete is recorded when FormSubmit lands the visitor on
      /thank-you/, so the two together show any drop-off in between. */
-  $$('[data-form]').forEach(function (form) {
+  $$('form[data-form], form[action="/api/lead"]').forEach(function (form) {
     form.addEventListener('submit', function () {
       if (!form.checkValidity()) return;
       var sel = form.querySelector('select[name="Project Type"]');
