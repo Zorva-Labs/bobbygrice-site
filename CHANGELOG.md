@@ -1,5 +1,8 @@
 # Changelog — Bobby G. Rice
 
+## 2026-12-22 — Align AI-readable artist facts
+- Aligned the llms.txt career length and CMA wording with the existing visible biography and awards list; removed a song not named on the public pages. Homepage description no longer asserts a conflicting nomination count. No new career claims.
+
 ## 2026-12-22 — Artist bio answer sections
 - Marked the existing career summary as the short answer and organized unchanged biography paragraphs into clear headings for the signature hit, early career, stages and current work. No biography or career claims rewritten.
 
