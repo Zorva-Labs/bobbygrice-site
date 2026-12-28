@@ -1,5 +1,13 @@
 # Changelog — Bobby G. Rice
 
+## 2026-12-28 — the ad click id on every lead
+- **Asked (Michael):** "patch the live sites and deploy them", the live half of rulebook 59–60.
+- **The ad click:** the visit cookie (`functions/_middleware.js`) now carries the campaign name and the click id as they arrived, and `functions/_lib/visit.js` puts them on the lead’s row: `utm_campaign`, `click_gclid`, `click_gbraid`, `click_wbraid`, `click_fbclid`, `click_msclkid` (`migrations/0015_lead_click_ids.sql`, applied to the live database). The campaign shows in the lead mail; the id is on the row only.
+- **No phone number is linked on this site**, so there is no tap to count and no event was added.
+- **The privacy page** says what the cookie holds and what it is for.
+- **Checked:** the repo's check passes, and after the deploy the live site was read back for each piece.
+- **Owed:** nothing.
+
 ## 2026-12-22 — Align AI-readable artist facts
 - Aligned the llms.txt career length and CMA wording with the existing visible biography and awards list; removed a song not named on the public pages. Homepage description no longer asserts a conflicting nomination count. No new career claims.
 
