@@ -1,5 +1,13 @@
 # Changelog — Bobby G. Rice
 
+## 2026-12-30 — Crawlers no longer count as visits on /traffic
+- **Asked (Michael):** "fix all sites traffic pages."
+- **Was:** the site's own log counted crawlers from data-center networks as people. In the last 30 days this site logged 318 visits as people; with the new list it would have been 163.
+- **Now:** 84 more networks and 16 proxy sellers are logged as "Hosting network" (`functions/_middleware.js`, from traffic-kit). The label is on the page view only: forms, calls and lead sources are unchanged.
+- The Analytics tab's two notes about Google's tag now say bots are part of the gap.
+- **Expect** visits to step down from today. Earlier days keep their old figures.
+- **Owed:** nothing.
+
 ## 2026-12-28 — the ad click id on every lead
 - **Asked (Michael):** "patch the live sites and deploy them", the live half of rulebook 59–60.
 - **The ad click:** the visit cookie (`functions/_middleware.js`) now carries the campaign name and the click id as they arrived, and `functions/_lib/visit.js` puts them on the lead’s row: `utm_campaign`, `click_gclid`, `click_gbraid`, `click_wbraid`, `click_fbclid`, `click_msclkid` (`migrations/0015_lead_click_ids.sql`, applied to the live database). The campaign shows in the lead mail; the id is on the row only.
