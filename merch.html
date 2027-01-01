@@ -9,8 +9,8 @@
   <meta name="theme-color" content="#0a0a0a">
 
   <!-- Primary SEO -->
-  <title>Bobby G. Rice Merch | Albums &amp; Autographed CDs</title>
-  <meta name="description" content="Autographed CDs from Bobby G. Rice: Legacy Edition (25 tracks, $19.99), Then and Now and more. Free shipping in the USA, signed to whoever you name.">
+  <title>Bobby Rice Autographed CDs | Legacy Edition $19.99</title>
+  <meta name="description" content="Shop autographed Bobby G. Rice CDs: Legacy Edition, 25 tracks for $19.99, plus Then and Now. Free USA shipping, signed to the name you choose.">
   <meta name="keywords" content="Bobby G Rice merch, Bobby G Rice CDs, Then and Now CD, Legend album, Bobby's Best, autographed country music CDs">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://www.bobbygrice.com/merch">
@@ -18,8 +18,8 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.bobbygrice.com/merch">
-  <meta property="og:title" content="Bobby's Merch | Bobby G. Rice Albums &amp; Autographed CDs">
-  <meta property="og:description" content="Autographed CDs of Then and Now, Legend, and Bobby's Best — free USA shipping. Personalized to the recipient of your choosing.">
+  <meta property="og:title" content="Bobby Rice Autographed CDs | Legacy Edition $19.99">
+  <meta property="og:description" content="Shop autographed Bobby G. Rice CDs: Legacy Edition, 25 tracks for $19.99, plus Then and Now. Free USA shipping, signed to the name you choose.">
   <meta property="og:image" content="https://www.bobbygrice.com/images/share-legacy-edition.jpg">
   <meta property="og:image:secure_url" content="https://www.bobbygrice.com/images/share-legacy-edition.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -30,8 +30,8 @@
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Bobby's Merch | Bobby G. Rice">
-  <meta name="twitter:description" content="Autographed CDs &mdash; free USA shipping.">
+  <meta name="twitter:title" content="Bobby Rice Autographed CDs | Legacy Edition $19.99">
+  <meta name="twitter:description" content="Shop autographed Bobby G. Rice CDs: Legacy Edition, 25 tracks for $19.99, plus Then and Now. Free USA shipping, signed to the name you choose.">
   <meta name="twitter:image" content="https://www.bobbygrice.com/images/share-legacy-edition.jpg">
   <meta name="twitter:image:alt" content="Bobby G. Rice's Legacy Edition album cover">
 
@@ -55,8 +55,8 @@
       "@type": "CollectionPage",
       "@id": "https://www.bobbygrice.com/merch#webpage",
       "url": "https://www.bobbygrice.com/merch",
-      "name": "Bobby G. Rice Merch | Albums & Autographed CDs",
-      "description": "Autographed CDs from Bobby G. Rice: Legacy Edition (25 tracks, $19.99), Then and Now and more. Free shipping in the USA, signed to whoever you name.",
+      "name": "Bobby Rice Autographed CDs | Legacy Edition $19.99",
+      "description": "Shop autographed Bobby G. Rice CDs: Legacy Edition, 25 tracks for $19.99, plus Then and Now. Free USA shipping, signed to the name you choose.",
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://www.bobbygrice.com/#website",
@@ -72,7 +72,7 @@
         "@id": "https://www.bobbygrice.com/merch#breadcrumb"
       },
       "inLanguage": "en-US",
-      "dateModified": "2026-10-09"
+      "dateModified": "2026-12-22"
     },
     {
       "@type": "BreadcrumbList",
@@ -321,6 +321,15 @@
     .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
     .hamburger.active span:nth-child(2) { opacity: 0; }
     .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+    .nav-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 44px; padding: 8px 18px; border: 1px solid #c9a84c;
+      color: #c9a84c; text-decoration: none; font-family: 'Bebas Neue', sans-serif;
+      font-size: 1rem; letter-spacing: 3px; text-transform: uppercase; white-space: nowrap;
+      transition: background 0.3s, color 0.3s;
+    }
+    .nav-cta:hover { background: #c9a84c; color: #0a0a0a; }
+    .mobile-book { display: none; }
 
     /* ===== HERO BANNER ===== */
     .merch-hero {
@@ -781,6 +790,18 @@
       .nav-links.open { display: flex; }
       .nav-links a { font-size: 1.5rem; }
       .hamburger { display: flex; }
+      .nav-cta { display: none; }
+      .mobile-book {
+        display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 999;
+        padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+        background: rgba(10,10,10,0.96); border-top: 1px solid rgba(201,168,76,0.4);
+      }
+      .mobile-book a {
+        width: 100%; text-align: center; padding: 14px 20px;
+        background: #c9a84c; color: #0a0a0a; text-decoration: none;
+        font-family: 'Bebas Neue', sans-serif; letter-spacing: 4px; text-transform: uppercase;
+      }
+      body { padding-bottom: 76px; }
       .merch-hero { padding: 100px 20px 40px; }
       .merch-hero-eyebrow { font-size: 0.85rem; letter-spacing: 5px; }
       .merch-hero-title { font-size: 2.6rem; line-height: 1.05; }
@@ -829,6 +850,7 @@
       <li><a href="/#videos" onclick="closeMenu()">Videos</a></li>
       <li><a href="/#contact" onclick="closeMenu()">Contact</a></li>
     </ul>
+    <a href="/#contact" class="nav-cta">Book Bobby</a>
     <div class="hamburger" id="hamburger" onclick="toggleMenu()">
       <span></span><span></span><span></span>
     </div>
@@ -1230,6 +1252,10 @@
       <a href="/privacy">Privacy</a>
     </div>
   </footer>
+
+  <div class="mobile-book">
+    <a href="/#contact">Book Bobby</a>
+  </div>
 
   <script>
     function toggleMenu() {

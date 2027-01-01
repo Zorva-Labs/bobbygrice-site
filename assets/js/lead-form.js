@@ -29,6 +29,10 @@
     button.textContent = 'Sending…';
     status.hidden = true;
 
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'form_submit', { form_id: 'booking', form_name: 'Book Bobby' });
+    }
+
     fetch('/api/lead', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
@@ -36,7 +40,13 @@
     })
       .then(function (res) { return res.json(); })
       .then(function (body) {
-        if (body && body.success === true) { location.href = '/thank-you'; return; }
+        if (body && body.success === true) {
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'generate_lead', { method: 'booking_form' });
+          }
+          location.href = '/thank-you';
+          return;
+        }
         if (!body || body.ok !== true) throw new Error('not saved');
         say('Thank you. Your message was sent.');
         form.reset();
